@@ -12,7 +12,7 @@ terraform {
     }
     grafana = {
       source  = "grafana/grafana"
-      version = "~> 4.45.0"
+      version = "~> 5.2.0"
     }
     infisical = {
       source  = "infisical/infisical"
